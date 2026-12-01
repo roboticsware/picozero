@@ -219,7 +219,7 @@ Potensiometr tomonidan bildirilgan qiymat, kuchlanish va foizni chop etish:
 
 .. note::
 
-    Thonny Python muharririda :meth:`print` chiqishini chizish uchun **View** > **Plotter**-ni tanlang. 
+    Thonny Python editorida :meth:`print` chiqishini chizish uchun **View** > **Plotter**-ni tanlang. 
 
 LED yorqinligini boshqarish uchun potensiometrdan foydalanish:
 
