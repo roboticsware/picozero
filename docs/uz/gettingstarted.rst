@@ -6,6 +6,11 @@
 Ishni boshlash
 =============
 
+.. tip::
+    ``picozero`` kutubxonasi yordamida bosqichma-bosqich o'rganish uchun bepul o'quv qo'llanmalari ham mavjud:
+
+    - O'zbekcha qo'llanma: `Python asosidagi PICO platasi <https://roboticsware.gitbook.io/python-pico>`_
+
 Mu yordamida o'rnatish
 =====================
 
